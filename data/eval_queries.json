@@ -1,0 +1,22 @@
+[
+  {"query": "What should a complete beginner read first?", "relevant_ids": ["general-009"]},
+  {"query": "Where do I file a bug with CPython?", "relevant_ids": ["general-012"]},
+  {"query": "Why is the language named after a snake?", "relevant_ids": ["general-016"]},
+  {"query": "Where are the Python release version numbers explained?", "relevant_ids": ["general-006"]},
+  {"query": "Where can I download Python's implementation code?", "relevant_ids": ["general-007"]},
+  {"query": "How can I make a shell script runnable on Linux?", "relevant_ids": ["library-023"]},
+  {"query": "Which library copies one file to another?", "relevant_ids": ["library-033"]},
+  {"query": "Which Python module helps me test code?", "relevant_ids": ["library-026"]},
+  {"query": "How to send an email using SMTP?", "relevant_ids": ["library-039"]},
+  {"query": "How can I use a pool of worker threads?", "relevant_ids": ["library-030"]},
+  {"query": "How do I open a port over serial RS232?", "relevant_ids": ["library-036"]},
+  {"query": "How can I debug by stepping through breakpoints?", "relevant_ids": ["programming-041"]},
+  {"query": "Where do I read the Python style conventions?", "relevant_ids": ["programming-044"]},
+  {"query": "Why does a loop closure always use its last value?", "relevant_ids": ["programming-047"]},
+  {"query": "A mutable dictionary default is reused on another call", "relevant_ids": ["programming-050"]},
+  {"query": "Why did editing one array change the other?", "relevant_ids": ["programming-053"]},
+  {"query": "What is the difference between parameter and argument?", "relevant_ids": ["programming-052"]},
+  {"query": "My text value needs to become an integer", "relevant_ids": ["programming-066"]},
+  {"query": "Can I edit a string character directly?", "relevant_ids": ["programming-068"]},
+  {"query": "How can I see the methods an instance has?", "relevant_ids": ["programming-057"]}
+]

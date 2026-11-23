@@ -1,0 +1,83 @@
+Python 3.9.6
+Command: python3 -S -m unittest discover -s tests -v
+test_benchmark_ids_and_dataset_schema (test_edge_cases.EvaluationTests) ... ok
+test_exact_metrics_include_rank_beyond_five_and_no_match (test_edge_cases.EvaluationTests) ... ok
+test_invalid_judgments_and_empty_set_rejected (test_edge_cases.EvaluationTests) ... ok
+test_precision_uses_five_even_with_short_results (test_edge_cases.EvaluationTests) ... ok
+test_cli_no_results_and_invalid_method (test_edge_cases.ScoringTests) ... ok
+test_duplicate_ids_rejected (test_edge_cases.ScoringTests) ... ok
+test_empty_corpus_and_zero_token_documents (test_edge_cases.ScoringTests) ... ok
+test_exact_bm25_length_normalization (test_edge_cases.ScoringTests) ... ok
+test_exact_tfidf_and_query_frequency (test_edge_cases.ScoringTests) ... ok
+test_nonpositive_limits (test_edge_cases.ScoringTests) ... ok
+test_postings_and_lengths (test_edge_cases.ScoringTests) ... ok
+test_query_with_unknown_terms_keeps_known_matches (test_edge_cases.ScoringTests) ... ok
+test_result_fields_are_escaped (test_edge_cases.ScoringTests) ... ok
+test_ties_break_by_id_before_limiting (test_edge_cases.ScoringTests) ... ok
+test_whitespace_page_is_initial_state (test_edge_cases.ScoringTests) ... ok
+test_bad_method_falls_back_to_bm25 (test_http.HTTPTests) ... ok
+test_both_methods_and_source_links (test_http.HTTPTests) ... ok
+test_home_and_blank_query (test_http.HTTPTests) ... ok
+test_input_escaping_and_query_limit (test_http.HTTPTests) ... ok
+test_stopwords_and_unknown_query (test_http.HTTPTests) ... ok
+test_unknown_path_returns_404 (test_http.HTTPTests) ... ok
+test_bad_method (test_search.RetrievalTests) ... ok
+test_bm25_finds_relevant_document (test_search.RetrievalTests) ... ok
+test_dataset_entries (test_search.RetrievalTests) ... ok
+test_empty_or_stopword_query_returns_nothing (test_search.RetrievalTests) ... ok
+test_evaluation_metrics_are_in_valid_range (test_search.RetrievalTests) ... ok
+test_html_escapes_user_input (test_search.RetrievalTests) ... ok
+test_inverted_index_contains_terms (test_search.RetrievalTests) ... ok
+test_no_match_returns_nothing (test_search.RetrievalTests) ... ok
+test_results_sorted_and_limited (test_search.RetrievalTests) ... ok
+test_small_illustrative_ranking (test_search.RetrievalTests) ... ok
+test_stopwords_are_removed (test_search.RetrievalTests) ... ok
+test_tfidf_finds_relevant_document (test_search.RetrievalTests) ... ok
+test_tokenizer (test_search.RetrievalTests) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.585s
+
+OK
+
+Python 3.15.2
+Command: python3 -S -m unittest discover -s tests -v
+test_benchmark_ids_and_dataset_schema (test_edge_cases.EvaluationTests.test_benchmark_ids_and_dataset_schema) ... ok
+test_exact_metrics_include_rank_beyond_five_and_no_match (test_edge_cases.EvaluationTests.test_exact_metrics_include_rank_beyond_five_and_no_match) ... ok
+test_invalid_judgments_and_empty_set_rejected (test_edge_cases.EvaluationTests.test_invalid_judgments_and_empty_set_rejected) ... ok
+test_precision_uses_five_even_with_short_results (test_edge_cases.EvaluationTests.test_precision_uses_five_even_with_short_results) ... ok
+test_cli_no_results_and_invalid_method (test_edge_cases.ScoringTests.test_cli_no_results_and_invalid_method) ... ok
+test_duplicate_ids_rejected (test_edge_cases.ScoringTests.test_duplicate_ids_rejected) ... ok
+test_empty_corpus_and_zero_token_documents (test_edge_cases.ScoringTests.test_empty_corpus_and_zero_token_documents) ... ok
+test_exact_bm25_length_normalization (test_edge_cases.ScoringTests.test_exact_bm25_length_normalization) ... ok
+test_exact_tfidf_and_query_frequency (test_edge_cases.ScoringTests.test_exact_tfidf_and_query_frequency) ... ok
+test_nonpositive_limits (test_edge_cases.ScoringTests.test_nonpositive_limits) ... ok
+test_postings_and_lengths (test_edge_cases.ScoringTests.test_postings_and_lengths) ... ok
+test_query_with_unknown_terms_keeps_known_matches (test_edge_cases.ScoringTests.test_query_with_unknown_terms_keeps_known_matches) ... ok
+test_result_fields_are_escaped (test_edge_cases.ScoringTests.test_result_fields_are_escaped) ... ok
+test_ties_break_by_id_before_limiting (test_edge_cases.ScoringTests.test_ties_break_by_id_before_limiting) ... ok
+test_whitespace_page_is_initial_state (test_edge_cases.ScoringTests.test_whitespace_page_is_initial_state) ... ok
+test_bad_method_falls_back_to_bm25 (test_http.HTTPTests.test_bad_method_falls_back_to_bm25) ... ok
+test_both_methods_and_source_links (test_http.HTTPTests.test_both_methods_and_source_links) ... ok
+test_home_and_blank_query (test_http.HTTPTests.test_home_and_blank_query) ... ok
+test_input_escaping_and_query_limit (test_http.HTTPTests.test_input_escaping_and_query_limit) ... ok
+test_stopwords_and_unknown_query (test_http.HTTPTests.test_stopwords_and_unknown_query) ... ok
+test_unknown_path_returns_404 (test_http.HTTPTests.test_unknown_path_returns_404) ... ok
+test_bad_method (test_search.RetrievalTests.test_bad_method) ... ok
+test_bm25_finds_relevant_document (test_search.RetrievalTests.test_bm25_finds_relevant_document) ... ok
+test_dataset_entries (test_search.RetrievalTests.test_dataset_entries) ... ok
+test_empty_or_stopword_query_returns_nothing (test_search.RetrievalTests.test_empty_or_stopword_query_returns_nothing) ... ok
+test_evaluation_metrics_are_in_valid_range (test_search.RetrievalTests.test_evaluation_metrics_are_in_valid_range) ... ok
+test_html_escapes_user_input (test_search.RetrievalTests.test_html_escapes_user_input) ... ok
+test_inverted_index_contains_terms (test_search.RetrievalTests.test_inverted_index_contains_terms) ... ok
+test_no_match_returns_nothing (test_search.RetrievalTests.test_no_match_returns_nothing) ... ok
+test_results_sorted_and_limited (test_search.RetrievalTests.test_results_sorted_and_limited) ... ok
+test_small_illustrative_ranking (test_search.RetrievalTests.test_small_illustrative_ranking) ... ok
+test_stopwords_are_removed (test_search.RetrievalTests.test_stopwords_are_removed) ... ok
+test_tfidf_finds_relevant_document (test_search.RetrievalTests.test_tfidf_finds_relevant_document) ... ok
+test_tokenizer (test_search.RetrievalTests.test_tokenizer) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.572s
+
+OK

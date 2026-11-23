@@ -1,0 +1,492 @@
+[
+  {
+    "id": "general-001",
+    "question": "What is Python?",
+    "answer": "Python is an interpreted, interactive, object-oriented programming language that also supports procedural and functional programming.",
+    "source": "https://docs.python.org/3/faq/general.html#what-is-python",
+    "section": "general"
+  },
+  {
+    "id": "general-002",
+    "question": "What is the Python Software Foundation?",
+    "answer": "The Python Software Foundation is a nonprofit that supports Python and its open source community.",
+    "source": "https://docs.python.org/3/faq/general.html#what-is-the-python-software-foundation",
+    "section": "general"
+  },
+  {
+    "id": "general-003",
+    "question": "Are there copyright restrictions on the use of Python?",
+    "answer": "Python is available under an open source license. Keep the required copyright and license notices when redistributing it.",
+    "source": "https://docs.python.org/3/faq/general.html#are-there-copyright-restrictions-on-the-use-of-python",
+    "section": "general"
+  },
+  {
+    "id": "general-004",
+    "question": "Why was Python created in the first place?",
+    "answer": "Guido van Rossum started Python after working on the ABC language and wanting a flexible interpreted programming language.",
+    "source": "https://docs.python.org/3/faq/general.html#why-was-python-created-in-the-first-place",
+    "section": "general"
+  },
+  {
+    "id": "general-005",
+    "question": "What is Python good for?",
+    "answer": "Python is a general-purpose language used for automation, web applications, scientific computing, and many other tasks.",
+    "source": "https://docs.python.org/3/faq/general.html#what-is-python-good-for",
+    "section": "general"
+  },
+  {
+    "id": "general-006",
+    "question": "How does the Python version numbering scheme work?",
+    "answer": "Python versions have major, minor, and micro numbers. Micro releases generally include bug fixes.",
+    "source": "https://docs.python.org/3/faq/general.html#how-does-the-python-version-numbering-scheme-work",
+    "section": "general"
+  },
+  {
+    "id": "general-007",
+    "question": "How do I obtain a copy of the Python source?",
+    "answer": "Python source is available from the official Python downloads page and the python/cpython GitHub repository.",
+    "source": "https://docs.python.org/3/faq/general.html#how-do-i-obtain-a-copy-of-the-python-source",
+    "section": "general"
+  },
+  {
+    "id": "general-008",
+    "question": "How do I get documentation on Python?",
+    "answer": "The official documentation is at docs.python.org and is available in several formats.",
+    "source": "https://docs.python.org/3/faq/general.html#how-do-i-get-documentation-on-python",
+    "section": "general"
+  },
+  {
+    "id": "general-009",
+    "question": "I've never programmed before. Is there a Python tutorial?",
+    "answer": "The official Python documentation includes a tutorial, and there are many beginner tutorials and books.",
+    "source": "https://docs.python.org/3/faq/general.html#i-ve-never-programmed-before-is-there-a-python-tutorial",
+    "section": "general"
+  },
+  {
+    "id": "general-010",
+    "question": "Is there a newsgroup or mailing list devoted to Python?",
+    "answer": "Python has discussion forums and mailing lists, including the long-running python-list mailing list.",
+    "source": "https://docs.python.org/3/faq/general.html#is-there-a-newsgroup-or-mailing-list-devoted-to-python",
+    "section": "general"
+  },
+  {
+    "id": "general-011",
+    "question": "How do I get a beta test version of Python?",
+    "answer": "Pre-release versions are available on the official Python downloads pages.",
+    "source": "https://docs.python.org/3/faq/general.html#how-do-i-get-a-beta-test-version-of-python",
+    "section": "general"
+  },
+  {
+    "id": "general-012",
+    "question": "How do I submit bug reports and patches for Python?",
+    "answer": "Use the official CPython GitHub issue tracker to report bugs and contribute patches.",
+    "source": "https://docs.python.org/3/faq/general.html#how-do-i-submit-bug-reports-and-patches-for-python",
+    "section": "general"
+  },
+  {
+    "id": "general-013",
+    "question": "Are there any published articles about Python that I can reference?",
+    "answer": "Published articles and books about Python are available, including early papers written by its creator.",
+    "source": "https://docs.python.org/3/faq/general.html#are-there-any-published-articles-about-python-that-i-can-reference",
+    "section": "general"
+  },
+  {
+    "id": "general-014",
+    "question": "Are there any books on Python?",
+    "answer": "Many Python books are available, and the Python wiki keeps a list of books.",
+    "source": "https://docs.python.org/3/faq/general.html#are-there-any-books-on-python",
+    "section": "general"
+  },
+  {
+    "id": "general-015",
+    "question": "Where in the world is www.python.org located?",
+    "answer": "The Python project's infrastructure is managed across locations by the Python Infrastructure Team.",
+    "source": "https://docs.python.org/3/faq/general.html#where-in-the-world-is-www-python-org-located",
+    "section": "general"
+  },
+  {
+    "id": "general-016",
+    "question": "Why is it called Python?",
+    "answer": "Guido van Rossum named Python after the Monty Python comedy group.",
+    "source": "https://docs.python.org/3/faq/general.html#why-is-it-called-python",
+    "section": "general"
+  },
+  {
+    "id": "general-017",
+    "question": "How stable is Python?",
+    "answer": "Python has a long history of stable releases, with bug-fix updates for supported versions.",
+    "source": "https://docs.python.org/3/faq/general.html#how-stable-is-python",
+    "section": "general"
+  },
+  {
+    "id": "general-018",
+    "question": "How many people are using Python?",
+    "answer": "Python has millions of users, but an exact count is difficult because downloads are distributed across many sources.",
+    "source": "https://docs.python.org/3/faq/general.html#how-many-people-are-using-python",
+    "section": "general"
+  },
+  {
+    "id": "general-019",
+    "question": "Have any significant projects been done in Python?",
+    "answer": "Many significant projects use Python. The Python website lists success stories and examples.",
+    "source": "https://docs.python.org/3/faq/general.html#have-any-significant-projects-been-done-in-python",
+    "section": "general"
+  },
+  {
+    "id": "general-020",
+    "question": "What new developments are expected for Python in the future?",
+    "answer": "Python Enhancement Proposals, or PEPs, describe proposed features and release schedules.",
+    "source": "https://docs.python.org/3/faq/general.html#what-new-developments-are-expected-for-python-in-the-future",
+    "section": "general"
+  },
+  {
+    "id": "library-021",
+    "question": "How do I find a module or application to perform task X?",
+    "answer": "Check the Python standard library reference, then search the Python Package Index for third-party packages.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-find-a-module-or-application-to-perform-task-x",
+    "section": "library"
+  },
+  {
+    "id": "library-022",
+    "question": "Where is the math.py (socket.py, regex.py, etc.) source file?",
+    "answer": "Some Python modules are built-in or compiled extensions, so they may be implemented in C instead of a Python file.",
+    "source": "https://docs.python.org/3/faq/library.html#where-is-the-math-py-socket-py-regex-py-etc-source-file",
+    "section": "library"
+  },
+  {
+    "id": "library-023",
+    "question": "How do I make a Python script executable on Unix?",
+    "answer": "Make the script executable with chmod and add a shebang line pointing to the Python interpreter.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-make-a-python-script-executable-on-unix",
+    "section": "library"
+  },
+  {
+    "id": "library-024",
+    "question": "Is there an equivalent to C's onexit() in Python?",
+    "answer": "The atexit module lets you register functions to run when the interpreter exits normally.",
+    "source": "https://docs.python.org/3/faq/library.html#is-there-an-equivalent-to-c-s-onexit-in-python",
+    "section": "library"
+  },
+  {
+    "id": "library-025",
+    "question": "Why don't my signal handlers work?",
+    "answer": "A common problem is that the signal handler has the wrong argument list; handlers receive signal number and frame.",
+    "source": "https://docs.python.org/3/faq/library.html#why-don-t-my-signal-handlers-work",
+    "section": "library"
+  },
+  {
+    "id": "library-026",
+    "question": "How do I test a Python program or component?",
+    "answer": "Use unittest for automated tests or doctest for examples written in documentation strings.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-test-a-python-program-or-component",
+    "section": "library"
+  },
+  {
+    "id": "library-027",
+    "question": "How do I create documentation from doc strings?",
+    "answer": "Use pydoc to generate documentation from docstrings in Python source files.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-create-documentation-from-doc-strings",
+    "section": "library"
+  },
+  {
+    "id": "library-028",
+    "question": "How do I get a single keypress at a time?",
+    "answer": "On Unix, the curses module or terminal-control utilities can read a single keypress.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-get-a-single-keypress-at-a-time",
+    "section": "library"
+  },
+  {
+    "id": "library-029",
+    "question": "How do I program using threads?",
+    "answer": "Use the threading module for high-level thread operations in Python.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-program-using-threads",
+    "section": "library"
+  },
+  {
+    "id": "library-030",
+    "question": "How do I parcel out work among a bunch of worker threads?",
+    "answer": "Use concurrent.futures.ThreadPoolExecutor, or build a worker queue using the queue module.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-parcel-out-work-among-a-bunch-of-worker-threads",
+    "section": "library"
+  },
+  {
+    "id": "library-031",
+    "question": "What kinds of global value mutation are thread-safe?",
+    "answer": "Thread behavior depends on the Python implementation, interpreter locking, and individual operations; use synchronization when needed.",
+    "source": "https://docs.python.org/3/faq/library.html#what-kinds-of-global-value-mutation-are-thread-safe",
+    "section": "library"
+  },
+  {
+    "id": "library-032",
+    "question": "Can't we get rid of the Global Interpreter Lock?",
+    "answer": "The Global Interpreter Lock affects threading in common Python implementations; Python also supports free-threaded builds in newer versions.",
+    "source": "https://docs.python.org/3/faq/library.html#can-t-we-get-rid-of-the-global-interpreter-lock",
+    "section": "library"
+  },
+  {
+    "id": "library-033",
+    "question": "How do I copy a file?",
+    "answer": "Use shutil.copyfile to copy a file's contents, or shutil.copy to copy a file and its mode.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-copy-a-file",
+    "section": "library"
+  },
+  {
+    "id": "library-034",
+    "question": "How do I read (or write) binary data?",
+    "answer": "Use binary file modes and the struct module to pack or unpack structured binary values.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-read-or-write-binary-data",
+    "section": "library"
+  },
+  {
+    "id": "library-035",
+    "question": "I can't seem to use os.read() on a pipe created with os.popen(); why?",
+    "answer": "os.read takes a file descriptor, while os.popen returns a higher-level file object.",
+    "source": "https://docs.python.org/3/faq/library.html#i-can-t-seem-to-use-os-read-on-a-pipe-created-with-os-popen-why",
+    "section": "library"
+  },
+  {
+    "id": "library-036",
+    "question": "How do I access the serial (RS232) port?",
+    "answer": "The pyserial package supports serial port access on several operating systems.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-access-the-serial-rs232-port",
+    "section": "library"
+  },
+  {
+    "id": "library-037",
+    "question": "Why doesn't closing sys.stdout (stdin, stderr) really close it?",
+    "answer": "Closing sys.stdout, sys.stdin, or sys.stderr marks the Python file object closed but leaves its underlying C file descriptor open. Ordinary files opened with open normally close both layers.",
+    "source": "https://docs.python.org/3/faq/library.html#why-doesn-t-closing-sys-stdout-stdin-stderr-really-close-it",
+    "section": "library"
+  },
+  {
+    "id": "library-038",
+    "question": "What WWW tools are there for Python?",
+    "answer": "Python's standard library includes modules for HTTP, URLs, sockets, and web services.",
+    "source": "https://docs.python.org/3/faq/library.html#what-www-tools-are-there-for-python",
+    "section": "library"
+  },
+  {
+    "id": "library-039",
+    "question": "How do I send mail from a Python script?",
+    "answer": "The smtplib standard library module can send email through an SMTP server.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-send-mail-from-a-python-script",
+    "section": "library"
+  },
+  {
+    "id": "library-040",
+    "question": "How do I avoid blocking in the connect() method of a socket?",
+    "answer": "Use a nonblocking socket and monitor readiness with select or similar I/O facilities.",
+    "source": "https://docs.python.org/3/faq/library.html#how-do-i-avoid-blocking-in-the-connect-method-of-a-socket",
+    "section": "library"
+  },
+  {
+    "id": "programming-041",
+    "question": "Is there a source code-level debugger with breakpoints and single-stepping?",
+    "answer": "Yes. Use pdb or the builtin breakpoint function for debugging Python code.",
+    "source": "https://docs.python.org/3/faq/programming.html#is-there-a-source-code-level-debugger-with-breakpoints-and-single-stepping",
+    "section": "programming"
+  },
+  {
+    "id": "programming-042",
+    "question": "Are there tools to help find bugs or perform static analysis?",
+    "answer": "Tools such as Ruff, Pylint, and Pyflakes check code for issues; type checkers check type hints.",
+    "source": "https://docs.python.org/3/faq/programming.html#are-there-tools-to-help-find-bugs-or-perform-static-analysis",
+    "section": "programming"
+  },
+  {
+    "id": "programming-043",
+    "question": "How can I create a stand-alone binary from a Python script?",
+    "answer": "Tools can package a Python program and its dependencies into a distributable executable.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-can-i-create-a-stand-alone-binary-from-a-python-script",
+    "section": "programming"
+  },
+  {
+    "id": "programming-044",
+    "question": "Are there coding standards or a style guide for Python programs?",
+    "answer": "PEP 8 is the standard Python style guide.",
+    "source": "https://docs.python.org/3/faq/programming.html#are-there-coding-standards-or-a-style-guide-for-python-programs",
+    "section": "programming"
+  },
+  {
+    "id": "programming-045",
+    "question": "Why am I getting an UnboundLocalError when the variable has a value?",
+    "answer": "Assigning to a variable inside a function normally makes it local, so reading it before assignment raises UnboundLocalError.",
+    "source": "https://docs.python.org/3/faq/programming.html#why-am-i-getting-an-unboundlocalerror-when-the-variable-has-a-value",
+    "section": "programming"
+  },
+  {
+    "id": "programming-046",
+    "question": "What are the rules for local and global variables in Python?",
+    "answer": "Assignments in a function create local variables by default. Use global or nonlocal to refer to outer variables when appropriate.",
+    "source": "https://docs.python.org/3/faq/programming.html#what-are-the-rules-for-local-and-global-variables-in-python",
+    "section": "programming"
+  },
+  {
+    "id": "programming-047",
+    "question": "Why do lambdas defined in a loop with different values all return the same result?",
+    "answer": "Closures capture variables, not their values at definition time; loop lambdas can all see the final loop value.",
+    "source": "https://docs.python.org/3/faq/programming.html#why-do-lambdas-defined-in-a-loop-with-different-values-all-return-the-same-result",
+    "section": "programming"
+  },
+  {
+    "id": "programming-048",
+    "question": "How do I share global variables across modules?",
+    "answer": "Place shared state in a dedicated module, then import that module where needed.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-share-global-variables-across-modules",
+    "section": "programming"
+  },
+  {
+    "id": "programming-049",
+    "question": "What are the best practices for using import in a module?",
+    "answer": "Put imports near the top of the file and avoid wildcard imports so names remain clear.",
+    "source": "https://docs.python.org/3/faq/programming.html#what-are-the-best-practices-for-using-import-in-a-module",
+    "section": "programming"
+  },
+  {
+    "id": "programming-050",
+    "question": "Why are default values shared between objects?",
+    "answer": "Mutable default arguments are evaluated once when a function is defined and reused across calls.",
+    "source": "https://docs.python.org/3/faq/programming.html#why-are-default-values-shared-between-objects",
+    "section": "programming"
+  },
+  {
+    "id": "programming-051",
+    "question": "How can I pass optional or keyword parameters from one function to another?",
+    "answer": "Use *args and **kwargs to collect and forward positional and keyword arguments.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-can-i-pass-optional-or-keyword-parameters-from-one-function-to-another",
+    "section": "programming"
+  },
+  {
+    "id": "programming-052",
+    "question": "What is the difference between arguments and parameters?",
+    "answer": "Parameters are names in a function definition; arguments are the actual values supplied when the function is called.",
+    "source": "https://docs.python.org/3/faq/programming.html#what-is-the-difference-between-arguments-and-parameters",
+    "section": "programming"
+  },
+  {
+    "id": "programming-053",
+    "question": "Why did changing list y also change list x?",
+    "answer": "Both variables can reference the same list object, so mutating it through one name affects the other.",
+    "source": "https://docs.python.org/3/faq/programming.html#why-did-changing-list-y-also-change-list-x",
+    "section": "programming"
+  },
+  {
+    "id": "programming-054",
+    "question": "How do I write a function with output parameters (call by reference)?",
+    "answer": "Python passes object references by assignment; return values or mutate a passed mutable object instead.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-write-a-function-with-output-parameters-call-by-reference",
+    "section": "programming"
+  },
+  {
+    "id": "programming-055",
+    "question": "How do you make a higher order function in Python?",
+    "answer": "A higher-order function accepts a function as an argument or returns a function, using nested functions or callable objects.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-you-make-a-higher-order-function-in-python",
+    "section": "programming"
+  },
+  {
+    "id": "programming-056",
+    "question": "How do I copy an object in Python?",
+    "answer": "Use copy.copy for shallow copies and copy.deepcopy for recursive deep copies.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-copy-an-object-in-python",
+    "section": "programming"
+  },
+  {
+    "id": "programming-057",
+    "question": "How can I find the methods or attributes of an object?",
+    "answer": "Call dir(object) to see names of attributes and methods available on an object.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-can-i-find-the-methods-or-attributes-of-an-object",
+    "section": "programming"
+  },
+  {
+    "id": "programming-058",
+    "question": "How can my code discover the name of an object?",
+    "answer": "Objects do not generally have a unique name; several variable names can reference the same object.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-can-my-code-discover-the-name-of-an-object",
+    "section": "programming"
+  },
+  {
+    "id": "programming-059",
+    "question": "What's up with the comma operator's precedence?",
+    "answer": "Comma is a separator rather than an operator in Python, such as when building tuples.",
+    "source": "https://docs.python.org/3/faq/programming.html#what-s-up-with-the-comma-operator-s-precedence",
+    "section": "programming"
+  },
+  {
+    "id": "programming-060",
+    "question": "Is there an equivalent of C's ternary operator?",
+    "answer": "Python supports conditional expressions using value_if_true if condition else value_if_false.",
+    "source": "https://docs.python.org/3/faq/programming.html#is-there-an-equivalent-of-c-s-ternary-operator",
+    "section": "programming"
+  },
+  {
+    "id": "programming-061",
+    "question": "Is it possible to write obfuscated one-liners in Python?",
+    "answer": "Python expressions can be nested into complex one-line programs, although readability generally suffers.",
+    "source": "https://docs.python.org/3/faq/programming.html#is-it-possible-to-write-obfuscated-one-liners-in-python",
+    "section": "programming"
+  },
+  {
+    "id": "programming-062",
+    "question": "What does the slash in a function parameter list mean?",
+    "answer": "A slash marks preceding function parameters as positional-only arguments.",
+    "source": "https://docs.python.org/3/faq/programming.html#what-does-the-slash-in-the-parameter-list-of-a-function-mean",
+    "section": "programming"
+  },
+  {
+    "id": "programming-063",
+    "question": "How do I specify hexadecimal and octal integers?",
+    "answer": "Use the 0x prefix for hexadecimal integers and the 0o prefix for octal integers.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-specify-hexadecimal-and-octal-integers",
+    "section": "programming"
+  },
+  {
+    "id": "programming-064",
+    "question": "Why does -22 // 10 return -3?",
+    "answer": "The // operator performs floor division, so negative noninteger quotients round down.",
+    "source": "https://docs.python.org/3/faq/programming.html#why-does-22-10-return-3",
+    "section": "programming"
+  },
+  {
+    "id": "programming-065",
+    "question": "How do I get an int literal attribute instead of SyntaxError?",
+    "answer": "Use parentheses or a space between an integer literal and the dot accessing its attribute.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-get-int-literal-attribute-instead-of-syntaxerror",
+    "section": "programming"
+  },
+  {
+    "id": "programming-066",
+    "question": "How do I convert a string to a number?",
+    "answer": "Use int(string) to parse integers and float(string) to parse floating-point values.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-convert-a-string-to-a-number",
+    "section": "programming"
+  },
+  {
+    "id": "programming-067",
+    "question": "How do I convert a number to a string?",
+    "answer": "Use str(value) to convert a number to text, or hex and oct for other number bases.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-convert-a-number-to-a-string",
+    "section": "programming"
+  },
+  {
+    "id": "programming-068",
+    "question": "How do I modify a string in place?",
+    "answer": "Python strings are immutable, so construct a new string rather than modifying an existing string in place.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-modify-a-string-in-place",
+    "section": "programming"
+  },
+  {
+    "id": "programming-069",
+    "question": "How do I use strings to call functions or methods?",
+    "answer": "Use a dictionary mapping names to callable functions, or getattr for named attributes.",
+    "source": "https://docs.python.org/3/faq/programming.html#how-do-i-use-strings-to-call-functions-methods",
+    "section": "programming"
+  },
+  {
+    "id": "programming-070",
+    "question": "Is there an equivalent to Perl's chomp for removing trailing newlines from strings?",
+    "answer": "Use rstrip with carriage return and newline characters to remove line endings.",
+    "source": "https://docs.python.org/3/faq/programming.html#is-there-an-equivalent-to-perl-s-chomp-for-removing-trailing-newlines-from-strings",
+    "section": "programming"
+  }
+]
