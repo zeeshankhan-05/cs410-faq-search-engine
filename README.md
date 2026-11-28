@@ -2,6 +2,10 @@
 
 A small local search engine that takes a natural-language question and returns ranked existing questions and short answers from 70 Python FAQ entries. It compares raw TF-IDF and BM25 using the CS 410 course formulas. Built by Zeeshan Khan for CS 410, Fall 2026.
 
+## Presentation
+
+[Project Demonstration Video](https://mediaspace.illinois.edu/media/t/1_0bgwrmtb)
+
 ## Requirements and quick start
 
 Python **3.9 or newer**, a terminal, and a browser for the optional web interface. Only the Python standard library is used: no pip install, API key, GPU, or cloud account is needed. Search, evaluation, and tests run offline once these files are available. External source links require internet access.
