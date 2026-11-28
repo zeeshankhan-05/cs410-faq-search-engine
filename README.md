@@ -73,7 +73,7 @@ These are exploratory results on a small author-created benchmark, not an indepe
 
 Run `python3 -m unittest discover -s tests -v` for all unit, CLI, and real localhost HTTP integration tests. Tests cover exact scoring, repeated terms, postings and lengths, stable ties, duplicate IDs, empty collections, no matches, metric arithmetic, HTML escaping, query limits, invalid methods, and 404 responses. No external network is used. The HTTP tests need permission to open a localhost port.
 
-See [TEST_RESULTS.txt](TEST_RESULTS.txt) and [VERIFICATION.md](VERIFICATION.md) for measured results, tested Python versions, and browser checks. No external lint/type-check tools are configured or required.
+The 34 tests passed on Python 3.9.6 and 3.15.2 on macOS. The local browser check covered both ranking methods, source links, empty results, and a narrow viewport.
 
 ## Files
 
@@ -90,13 +90,6 @@ README.md                        Setup, usage, and implementation
 DATA_SOURCE_AND_LICENSE.md       Provenance, notices, adaptation details
 PYTHON_LICENSE.txt               Complete upstream Python license text
 EVALUATION.md                    Label audit, metrics, and error analysis
-INITIAL_EVALUATION_RESULTS.txt   Preserved initial benchmark output
-EVALUATION_RESULTS.txt           Final measured evaluation output
-TEST_RESULTS.txt                 Captured test output
-VERIFICATION.md                  Verification record and limitations
-DEMO_SCRIPT.md                   Suggested 3–5 minute tutorial
-FINAL_SUBMISSION.md              Exact video and TextData steps
-PROGRESS_TEXTDATA.md             Historical Week 13 progress report
 .gitignore                      Python caches and local environment files
 ```
 
@@ -108,8 +101,6 @@ PROGRESS_TEXTDATA.md             Historical Week 13 progress report
 - **Running from another directory:** use the script's path; data paths are relative to the source files, not your current directory.
 - **Sandbox blocks HTTP tests/server:** allow localhost sockets. Search and evaluation still work without network access.
 - **Scope:** ASCII tokenization can split identifiers and non-English text. Answers omit caveats, and judgments are incomplete. Scores are ranking weights, not probabilities. This standard-library server is for local demonstration.
-
-The project includes no LLM, generated answers, external retrieval API, paid service, or public app deployment. The presentation and TextData update remain the author's final submission steps; see [FINAL_SUBMISSION.md](FINAL_SUBMISSION.md).
 
 ## Credits
 

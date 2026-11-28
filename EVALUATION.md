@@ -10,7 +10,7 @@ SHA-256 of the unchanged `data/eval_queries.json`:
 dcbffb300d941b08989f4e85b0a309351a939bc2a9c32044c7f9f4f99dd7e4ee
 ```
 
-No tokenizer/parameter tuning, training, synonym expansion, or development set was used. The initial benchmark was already visible during development, so it is not an untouched, independent held-out test. The one corpus correction was source-driven, not an attempt to improve a query score. Source URLs are not indexed. See `DATA_SOURCE_AND_LICENSE.md` for the change and `INITIAL_EVALUATION_RESULTS.txt` for preserved initial output.
+No tokenizer/parameter tuning, training, synonym expansion, or development set was used. The initial benchmark was already visible during development, so it is not an untouched, independent held-out test. The one corpus correction was source-driven, not an attempt to improve a query score. Source URLs are not indexed. See [data provenance and license](DATA_SOURCE_AND_LICENSE.md) for the change.
 
 ## Metrics and measured results
 
@@ -25,7 +25,7 @@ Reciprocal rank = 1 / rank of the first labeled relevant result; zero if none is
 | Final | TF-IDF | 0.180 | 0.725 | 18/20 |
 | Final | BM25 | 0.180 | 0.783 | 18/20 |
 
-Final output is saved in `EVALUATION_RESULTS.txt`. All first-relevant ranks and rounded aggregate metrics are unchanged after correcting `library-037`. Individual scores can change because document lengths and term statistics can change.
+Run `python3 evaluate.py` to reproduce the final output, including every first-relevant rank. All first-relevant ranks and rounded aggregate metrics are unchanged after correcting `library-037`. Individual scores can change because document lengths and term statistics can change.
 
 ## Examples and limitations
 
